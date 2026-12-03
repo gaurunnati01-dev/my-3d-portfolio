@@ -148,7 +148,6 @@ const Contact = () => {
               </div>
               <button
                 type="submit"
-                onClick={handleSubmit}
                 className="px-8 py-3 text-xs tracking-widest uppercase transition-all duration-300 border border-white rounded-full cursor-pointer hover:bg-white hover:text-black w-fit font-medium"
               >
                 Send via Mail

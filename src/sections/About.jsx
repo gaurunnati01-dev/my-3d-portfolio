@@ -3,7 +3,10 @@ import AnimatedHeaderSection from "../components/AnimatedHeaderSection";
 import { AnimatedTextLines } from "../components/AnimatedTextLines";
 import { useGSAP } from "@gsap/react";
 import gsap from "gsap";
+import { ScrollTrigger } from "gsap/all";
 import profileImg from "../assets/unnati-profile.jpg";
+
+gsap.registerPlugin(ScrollTrigger);
 
 const About = () => {
   const text = `Passionate about clean architecture
@@ -42,7 +45,7 @@ Currently, I am looking for a Software Developer role where I can bring my obses
       ease: "power4.out",
       scrollTrigger: { trigger: imgRef.current },
     });
-  });
+  }, []);
 
   return (
     <section id="about" className="min-h-screen bg-black rounded-b-4xl">
@@ -53,12 +56,12 @@ Currently, I am looking for a Software Developer role where I can bring my obses
         textColor={"text-white"}
         withScrollTrigger={true}
       />
-      <div className="flex flex-col items-center justify-between gap-16 px-10 pb-16 text-xl font-light tracking-wide lg:flex-row md:text-1xl lg:text-3xl text-white/80">
+      <div className="flex flex-col items-center justify-between gap-10 lg:gap-16 px-5 sm:px-10 pb-16 text-lg sm:text-xl font-light tracking-wide lg:flex-row lg:text-2xl xl:text-3xl text-white/80">
         <img
           ref={imgRef}
           src={profileImg}
           alt="Unnati Gaur"
-          className="w-md rounded-3xl object-cover grayscale"
+          className="w-full max-w-md rounded-3xl object-cover grayscale"
         />
         <AnimatedTextLines text={aboutText} className={"w-full"} />
       </div>

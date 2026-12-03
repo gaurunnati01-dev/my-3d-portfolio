@@ -4,6 +4,9 @@ import { servicesData } from "../constants";
 import { useMediaQuery } from "react-responsive";
 import { useGSAP } from "@gsap/react";
 import gsap from "gsap";
+import { ScrollTrigger } from "gsap/all";
+
+gsap.registerPlugin(ScrollTrigger);
 
 const Services = () => {
   const text = `I build secure, high-performance full-stack apps
@@ -41,7 +44,7 @@ const Services = () => {
         <div
           ref={(el) => (serviceRefs.current[index] = el)}
           key={index}
-          className="sticky min-h-[280px] p-6 px-10 pt-6 pb-12 text-white bg-black border-t-2 border-white/30"
+          className="sticky min-h-[260px] p-5 sm:p-6 px-5 sm:px-10 pt-6 pb-10 sm:pb-12 text-white bg-black border-t-2 border-white/30"
           style={
             isDesktop
               ? {
@@ -52,19 +55,19 @@ const Services = () => {
           }
         >
           <div className="flex items-center justify-between gap-4 font-light">
-            <div className="flex flex-col gap-6 w-full">
-              <h2 className="text-4xl lg:text-5xl break-words">{service.title}</h2>
-              <p className="text-xl leading-relaxed tracking-widest lg:text-2xl text-white/60 text-pretty">
+            <div className="flex flex-col gap-5 sm:gap-6 w-full">
+              <h2 className="text-3xl sm:text-4xl lg:text-5xl break-words">{service.title}</h2>
+              <p className="text-base sm:text-xl leading-relaxed tracking-wider lg:text-2xl text-white/60 text-pretty">
                 {service.description}
               </p>
-              <div className="flex flex-col gap-2 text-2xl sm:gap-4 lg:text-3xl text-white/80">
+              <div className="flex flex-col gap-2 text-lg sm:text-2xl sm:gap-4 lg:text-3xl text-white/80">
                 {service.items.map((item, itemIndex) => (
                   <div key={`item-${index}-${itemIndex}`}>
-                    <h3 className="flex">
-                      <span className="mr-12 text-lg text-white/30">
+                    <h3 className="flex items-baseline">
+                      <span className="mr-6 sm:mr-12 text-sm sm:text-lg text-white/30">
                         0{itemIndex + 1}
                       </span>
-                      {item.title}
+                      <span>{item.title}</span>
                     </h3>
                     {itemIndex < service.items.length - 1 && (
                       <div className="w-full h-px my-2 bg-white/30" />

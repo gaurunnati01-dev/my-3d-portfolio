@@ -115,7 +115,7 @@ body {
   background: #e5e5e0;
   color: black;
   scroll-behavior: smooth;
-  overflow-x: hidden;
+  overflow-x: clip;
   font-family: "Plus Jakarta Sans", var(--font-amiamie), sans-serif;
 }
 
@@ -128,7 +128,7 @@ h1, h2, h3 {
 }
 
 @utility banner-text-responsive {
-  @apply text-[68px] sm:text-[118px] md:text-[126px] lg:text-[152px];
+  @apply text-[42px] xs:text-[58px] sm:text-[96px] md:text-[118px] lg:text-[148px];
   font-family: "Syne", "Amiamie", sans-serif;
   font-weight: 800;
   letter-spacing: -0.03em;
@@ -137,18 +137,18 @@ h1, h2, h3 {
 }
 
 @utility value-text-responsive {
-  @apply text-2xl md:text-[26px] lg:text-[32px];
+  @apply text-lg sm:text-2xl md:text-[26px] lg:text-[32px];
   font-family: "Space Grotesk", "Plus Jakarta Sans", sans-serif;
 }
 
 @utility marquee-text-responsive {
-  @apply text-[28px] sm:text-[36px] lg:text-[42px];
+  @apply text-[22px] sm:text-[32px] lg:text-[42px];
   font-family: "Syne", sans-serif;
   letter-spacing: -0.02em;
 }
 
 @utility contact-text-responsive {
-  @apply text-[42px] sm:text-[52px] md:text-[62px] lg:text-[100px];
+  @apply text-[32px] xs:text-[38px] sm:text-[52px] md:text-[62px] lg:text-[96px];
   font-family: "Syne", sans-serif;
   line-height: 1.1;
   padding-bottom: 10px;

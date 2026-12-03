@@ -13,12 +13,11 @@ results driven webs/apps`;
   return (
     <section
       id="home"
-      className="relative flex flex-col justify-end min-h-screen bg-[#e5e5e0] overflow-hidden text-black"
+      className="relative flex flex-col justify-end min-h-[100dvh] bg-[#e5e5e0] overflow-hidden text-black"
     >
       {/* 3D Model Canvas centered in background */}
       <figure
-        className="absolute inset-0 z-0 pointer-events-none"
-        style={{ width: "100vw", height: "100vh" }}
+        className="absolute inset-0 z-0 w-full h-full pointer-events-none"
       >
         <Canvas
           shadows

@@ -1,4 +1,3 @@
-// index.js
 export const name = "Unnati Gaur";
 export const email = "gaurunnati01@gmail.com";
 
@@ -15,72 +14,53 @@ export const servicesData = [
     items: [
       {
         title: "Backend Engineering",
-        description: "(REST/GraphQL APIs, Microservices, Auth Systems)",
+        description: "(REST APIs, Node.js, Express, Auth Systems)",
       },
       {
         title: "Frontend Excellence",
-        description: "(React, Vue, TypeScript, Interactive UI/UX)",
+        description: "(React, Next.js, TypeScript, Interactive UI/UX)",
       },
       {
-        title: "Database Design",
-        description: "(SQL/NoSQL Optimization, Scalable Structures)",
+        title: "Database & State",
+        description: "(MongoDB, SQL, Optimized Data Modeling)",
       },
     ],
   },
   {
-    title: "DevOps & Cloud Solutions",
+    title: "Motion & Creative UI",
     description:
-      "Deploying software shouldn't be a gamble. I automate infrastructure, enforce security, and leverage cloud platforms (AWS/Azure) to keep your app running smoothly—24/7, at any scale.",
+      "Interfaces should feel alive without sacrificing speed. I engineer smooth scroll choreography, WebGL scenes, and responsive GSAP transitions across every breakpoint.",
     items: [
+      {
+        title: "GSAP & ScrollTrigger",
+        description: "(Pinned Tracks, Clip-Path Curtains, Text Reveals)",
+      },
+      {
+        title: "3D & WebGL",
+        description: "(Three.js, React Three Fiber, Drei)",
+      },
+      {
+        title: "Responsive Design",
+        description: "(Tailwind CSS v4, Fluid Typography, Mobile-First)",
+      },
+    ],
+  },
+  {
+    title: "AI & Applied Automation",
+    description:
+      "From browser computer-vision detection to CI-automated LLM pipelines, I build AI integrations with strict schema guards and resilient fallbacks.",
+    items: [
+      {
+        title: "Browser Vision",
+        description: "(face-api.js, MediaPipe Hands, Real-Time Sync)",
+      },
       {
         title: "CI/CD Pipelines",
-        description: "(GitHub Actions, Docker, Kubernetes)",
+        description: "(GitHub Actions, Static Exports, Automated Tests)",
       },
       {
-        title: "Server Management ",
-        description: "(Linux, Nginx, Load Balancing)",
-      },
-      {
-        title: "Performance Tuning",
-        description: "(Caching, Compression, Lighthouse 90+ Scores)",
-      },
-    ],
-  },
-  {
-    title: "Security & Optimization",
-    description:
-      "Slow or hacked apps destroy trust. I harden security (XSS/SQLI protection, OAuth) and optimize bottlenecks so your app stays fast, safe, and scalable as you grow.",
-    items: [
-      {
-        title: "Code Audits",
-        description: "(Refactoring, Tech Debt Cleanup)",
-      },
-      {
-        title: "Pen Testing",
-        description: "(Vulnerability Assessments)",
-      },
-      {
-        title: "SEO Tech Stack",
-        description: "(SSR, Metadata, Structured Data)",
-      },
-    ],
-  },
-  {
-    title: "Web & Mobile Apps",
-    description:
-      "A clunky interface can sink even the best ideas. I craft responsive, pixel perfect web and mobile apps (React Native/Flutter) that users love—bridging design and functionality seamlessly.",
-    items: [
-      {
-        title: "Cross-Platform Apps",
-        description: "(Single codebase for iOS/Android/Web)",
-      },
-      {
-        title: "PWAs",
-        description: "(Offline mode, Push Notifications)",
-      },
-      {
-        title: "E-Commerce",
-        description: "(Checkout flows, Payment Gateways, Inventory APIs)",
+        title: "Resilient APIs",
+        description: "(SHA Caching, Rate-Limit Fallbacks, Smoke Gates)",
       },
     ],
   },
@@ -89,118 +69,79 @@ export const servicesData = [
 export const projects = [
   {
     id: 1,
-    name: "LinkedIn Agent Skill",
+    name: "Aura — Mood-Based Music Player",
     description:
-      "11 Claude skills that write, humanize, and score LinkedIn posts — built on 21 hook formulas and a 5-check AI detection panel.",
-    image: "/projects/linkedin-agent-skill.png",
-    tags: [
-      { name: "claude", icon: "/tech/claude.png" },
-      { name: "python", icon: "/tech/python.png" },
-      { name: "linkedin", icon: "/tech/linkedin.png" },
-    ],
-    source_code_link: "https://github.com/Jakeschincariol/linkedin-agent-skill",
-    live_demo_link: "",
-    href: "https://github.com/Jakeschincariol/linkedin-agent-skill",
+      "Mood-adaptive web music player combining browser facial expression & gesture detection with synchronized playback and an interactive music companion.",
+    image: "/assets/projects/aura-sync-music-player.png",
     bgImage: "/assets/backgrounds/poster.jpg",
+    href: "https://aura-sync-music-player.onrender.com/",
     frameworks: [
-      { id: 1, name: "Claude" },
-      { id: 2, name: "Python" },
-      { id: 3, name: "LinkedIn" },
+      { id: 1, name: "JavaScript" },
+      { id: 2, name: "face-api.js" },
+      { id: 3, name: "MediaPipe" },
+      { id: 4, name: "Socket.IO" },
     ],
   },
   {
     id: 2,
-    name: "Mobile Accessories E-commerce",
+    name: "REJOUICE® — Interaction Clone",
     description:
-      "An online store specializing in phone accessories including cases, chargers, cables, and power banks with MagSafe compatibility.",
-    href: "",
-    image: "/assets/projects/mobile-accessories-store.jpg",
-    bgImage: "/assets/backgrounds/blanket.jpg",
+      "Full interaction study of rejouice.com built with Vite, React 19, TypeScript, Lenis smooth scroll, SplitType text reveals, and GSAP ScrollTrigger.",
+    image: "/assets/projects/rejouice-clone.png",
+    bgImage: "/assets/backgrounds/curtains.jpg",
+    href: "https://rejouice-six.vercel.app",
     frameworks: [
-      { id: 1, name: "React" },
-      { id: 2, name: "Next.js" },
-      { id: 3, name: "Node.js" },
-      { id: 4, name: "MongoDB" },
-      { id: 5, name: "Tailwind CSS" },
+      { id: 1, name: "React 19" },
+      { id: 2, name: "TypeScript" },
+      { id: 3, name: "GSAP" },
+      { id: 4, name: "Lenis" },
     ],
   },
   {
     id: 3,
-    name: "Plant Shop E-commerce",
+    name: "Locomotive Scroll Experience",
     description:
-      "An online store specializing in rare and decorative plants with a clean, user-friendly interface.",
-    href: "",
-    image: "/assets/projects/plant-shop.jpg",
-    bgImage: "/assets/backgrounds/curtains.jpg",
+      "Smooth scrolling and parallax storytelling showcase built with modular HTML5, CSS3, and JavaScript motion choreography.",
+    image: "/assets/projects/locomotive-effect.png",
+    bgImage: "/assets/backgrounds/blanket.jpg",
+    href: "https://github.com/gaurunnati01-dev/locomotive-scroll-website",
     frameworks: [
-      { id: 1, name: "React" },
-      { id: 2, name: "Next.js" },
-      { id: 3, name: "Stripe API" },
-      { id: 4, name: "Tailwind CSS" },
+      { id: 1, name: "HTML5" },
+      { id: 2, name: "CSS3" },
+      { id: 3, name: "JavaScript" },
     ],
   },
   {
     id: 4,
-    name: "Apple Tech Marketplace",
+    name: "Responsive Web Showcase Suite",
     description:
-      "An e-commerce platform for Apple products and accessories with deals and category filtering.",
-    href: "",
-    image: "/assets/projects/apple-tech-store.jpg",
+      "Mobile-first responsive layout suite demonstrating grid architecture, fluid typography, and cross-viewport consistency.",
+    image: "/assets/projects/demo-portfolio.png",
     bgImage: "/assets/backgrounds/map.jpg",
+    href: "https://github.com/gaurunnati01-dev/demo-portfolio",
     frameworks: [
-      { id: 1, name: "Blazor" },
-      { id: 2, name: "ASP.NET Core" },
-      { id: 3, name: "SQL Server" },
-      { id: 4, name: "Bootstrap" },
-    ],
-  },
-  {
-    id: 5,
-    name: "Electronics & Gadgets Store",
-    description:
-      "A multi-category online shop featuring electronics, home appliances, and gaming gear with special offers.",
-    href: "",
-    image: "/assets/projects/electronics-store.jpg",
-    bgImage: "/assets/backgrounds/poster.jpg",
-    frameworks: [
-      { id: 1, name: "Vue.js" },
-      { id: 2, name: "Laravel" },
-      { id: 3, name: "MySQL" },
-      { id: 4, name: "SCSS" },
-    ],
-  },
-  {
-    id: 6,
-    name: "Home Decor Marketplace",
-    description:
-      "A curated collection of designer home decor items, including furniture and artisan vases.",
-    href: "",
-    image: "/assets/projects/home-decor-store.jpg",
-    bgImage: "/assets/backgrounds/table.jpg",
-    frameworks: [
-      { id: 1, name: "Angular" },
-      { id: 2, name: "Firebase" },
-      { id: 3, name: "GraphQL" },
-      { id: 4, name: "Material UI" },
-    ],
-  },
-  {
-    id: 7,
-    name: "Digital Game Store",
-    description:
-      "A gaming platform featuring discounted titles, top sellers, and genre-based browsing.",
-    href: "",
-    image: "/assets/projects/game-store.jpg",
-    bgImage: "/assets/backgrounds/curtains.jpg",
-    frameworks: [
-      { id: 1, name: "Svelte" },
-      { id: 2, name: "Node.js" },
-      { id: 3, name: "MongoDB" },
-      { id: 4, name: "Chakra UI" },
+      { id: 1, name: "HTML5" },
+      { id: 2, name: "CSS3" },
+      { id: 3, name: "Responsive UI" },
     ],
   },
 ];
 
 export const socials = [
-  { name: "LinkedIn", href: "https://www.linkedin.com/in/unnatigaur01-developer" },
+  {
+    name: "LinkedIn",
+    href: "https://www.linkedin.com/in/unnatigaur01-developer",
+  },
+  {
+    name: "GitHub",
+    href: "https://github.com/gaurunnati01-dev",
+  },
+  {
+    name: "Instagram",
+    href: "https://www.instagram.com/decodedbyunnati/",
+  },
+  {
+    name: "Email",
+    href: "mailto:gaurunnati01@gmail.com",
+  },
 ];
