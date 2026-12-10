@@ -1,10 +1,10 @@
 import { useRef } from "react";
 import AnimatedHeaderSection from "../components/AnimatedHeaderSection";
 import { AnimatedTextLines } from "../components/AnimatedTextLines";
+import DeveloperAvatar3D from "../components/DeveloperAvatar3D";
 import { useGSAP } from "@gsap/react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/all";
-import profileImg from "../assets/unnati-profile.jpg";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -56,14 +56,14 @@ Currently, I am looking for a Software Developer role where I can bring my obses
         textColor={"text-white"}
         withScrollTrigger={true}
       />
-      <div className="flex flex-col items-center justify-between gap-10 lg:gap-16 px-5 sm:px-10 pb-16 text-lg sm:text-xl font-light tracking-wide lg:flex-row lg:text-2xl xl:text-3xl text-white/80">
-        <img
+      <div className="flex flex-col items-center justify-between gap-10 lg:gap-14 px-5 sm:px-10 pb-16 text-base sm:text-lg font-light tracking-wide lg:flex-row lg:text-xl text-white/85">
+        <div
           ref={imgRef}
-          src={profileImg}
-          alt="Unnati Gaur"
-          className="w-full max-w-md rounded-3xl object-cover grayscale"
-        />
-        <AnimatedTextLines text={aboutText} className={"w-full"} />
+          className="w-full max-w-sm flex justify-center shrink-0"
+        >
+          <DeveloperAvatar3D />
+        </div>
+        <AnimatedTextLines text={aboutText} className={"w-full leading-relaxed"} />
       </div>
     </section>
   );

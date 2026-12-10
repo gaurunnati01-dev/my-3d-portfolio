@@ -94,11 +94,11 @@
   --color-DarkLava: #393632;
   --color-SageGray: #8b8b73;
   --color-gold: #cfa355;
-  --font-trendy: "Syne", "Amiamie", "SF Pro Display", -apple-system, BlinkMacSystemFont, sans-serif;
-  --font-sans: "Plus Jakarta Sans", "Inter", "Amiamie", "SF Pro Text", -apple-system, BlinkMacSystemFont, sans-serif;
-  --font-mono: "Space Grotesk", ui-monospace, monospace;
-  --font-amiamie: "Plus Jakarta Sans", "Inter", "Amiamie", -apple-system, sans-serif;
-  --font-amiamie-round: "Syne", "Amiamie-Round", sans-serif;
+  --font-trendy: "Comic Neue", "Comic Sans MS", "SF Pro Rounded", "SF Pro Display", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: "Comic Neue", "Comic Sans MS", "SF Pro Rounded", "SF Pro Text", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "Comic Neue", "Comic Sans MS", "SF Pro Rounded", ui-monospace, monospace;
+  --font-amiamie: "Comic Neue", "Comic Sans MS", "SF Pro Rounded", "SF Pro Display", -apple-system, sans-serif;
+  --font-amiamie-round: "Comic Neue", "Comic Sans MS", "SF Pro Rounded", sans-serif;
 
   --animate-marquee: marquee 40s infinite linear;
   @keyframes marquee {
@@ -116,11 +116,11 @@ body {
   color: black;
   scroll-behavior: smooth;
   overflow-x: clip;
-  font-family: "Plus Jakarta Sans", var(--font-amiamie), sans-serif;
+  font-family: "Comic Neue", "Comic Sans MS", "SF Pro Rounded", "SF Pro Text", -apple-system, BlinkMacSystemFont, sans-serif;
 }
 
 h1, h2, h3 {
-  font-family: "Syne", var(--font-amiamie), sans-serif;
+  font-family: "Comic Neue", "Comic Sans MS", "SF Pro Rounded", "SF Pro Display", -apple-system, BlinkMacSystemFont, sans-serif;
 }
 
 @utility clip-path {
@@ -128,35 +128,43 @@ h1, h2, h3 {
 }
 
 @utility banner-text-responsive {
-  @apply text-[42px] xs:text-[58px] sm:text-[96px] md:text-[118px] lg:text-[148px];
-  font-family: "Syne", "Amiamie", sans-serif;
-  font-weight: 800;
-  letter-spacing: -0.03em;
-  line-height: 1.05;
-  padding-bottom: 10px;
+  @apply text-[28px] xs:text-[34px] sm:text-[48px] md:text-[60px] lg:text-[72px];
+  font-family: "Comic Neue", "Comic Sans MS", "SF Pro Rounded", "SF Pro Display", -apple-system, sans-serif;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  line-height: 1.08;
+  padding-bottom: 6px;
+}
+
+@utility hero-title-compact {
+  @apply text-[26px] xs:text-[30px] sm:text-[40px] md:text-[48px] lg:text-[54px];
+  font-family: "Comic Neue", "Comic Sans MS", "SF Pro Rounded", "SF Pro Display", -apple-system, sans-serif;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  line-height: 1.12;
 }
 
 @utility value-text-responsive {
-  @apply text-lg sm:text-2xl md:text-[26px] lg:text-[32px];
-  font-family: "Space Grotesk", "Plus Jakarta Sans", sans-serif;
+  @apply text-sm sm:text-base md:text-lg lg:text-xl;
+  font-family: "Comic Neue", "Comic Sans MS", "SF Pro Rounded", "SF Pro Text", -apple-system, sans-serif;
 }
 
 @utility marquee-text-responsive {
-  @apply text-[22px] sm:text-[32px] lg:text-[42px];
-  font-family: "Syne", sans-serif;
-  letter-spacing: -0.02em;
+  @apply text-base sm:text-xl lg:text-2xl;
+  font-family: "Comic Neue", "Comic Sans MS", "SF Pro Rounded", sans-serif;
+  letter-spacing: -0.01em;
 }
 
 @utility contact-text-responsive {
-  @apply text-[32px] xs:text-[38px] sm:text-[52px] md:text-[62px] lg:text-[96px];
-  font-family: "Syne", sans-serif;
-  line-height: 1.1;
-  padding-bottom: 10px;
+  @apply text-[22px] xs:text-[26px] sm:text-[34px] md:text-[42px] lg:text-[54px];
+  font-family: "Comic Neue", "Comic Sans MS", "SF Pro Rounded", sans-serif;
+  line-height: 1.15;
+  padding-bottom: 6px;
 }
 
 .section-head-text,
 .banner-text-responsive {
-  font-family: "Syne", sans-serif;
-  line-height: 1.05;
-  padding-bottom: 10px;
+  font-family: "Comic Neue", "Comic Sans MS", "SF Pro Rounded", "SF Pro Display", -apple-system, sans-serif;
+  line-height: 1.08;
+  padding-bottom: 6px;
 }

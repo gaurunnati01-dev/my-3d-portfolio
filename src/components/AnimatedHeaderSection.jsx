@@ -13,6 +13,7 @@ const AnimatedHeaderSection = ({
   text,
   textColor,
   withScrollTrigger = false,
+  compactTitle = false,
 }) => {
   const contextRef = useRef(null);
   const headerRef = useRef(null);
@@ -62,10 +63,11 @@ const AnimatedHeaderSection = ({
               {subTitle}
             </p>
           )}
-          <div className="px-5 sm:px-10 pb-4 overflow-visible">
+          <div className="px-5 sm:px-10 pb-2 overflow-visible">
             <h1
-              className={`flex flex-col gap-6 uppercase banner-text-responsive sm:gap-10 md:block pb-2.5 ${textColor}`}
-              style={{ lineHeight: 1.08, paddingBottom: "10px" }}
+              className={`flex flex-col gap-3 sm:gap-5 md:block pb-1 ${
+                compactTitle ? "hero-title-compact" : "uppercase banner-text-responsive"
+              } ${textColor}`}
             >
               {typeof title === "string"
                 ? titleParts.map((part, index) => (
@@ -78,7 +80,7 @@ const AnimatedHeaderSection = ({
       </div>
       <div className={`relative px-5 sm:px-10 ${textColor}`}>
         <div className="absolute inset-x-0 border-t-2" />
-        <div className="py-10 sm:py-16 text-end">
+        <div className="py-6 sm:py-10 text-end">
           <AnimatedTextLines
             text={text}
             className={`font-light uppercase value-text-responsive ${textColor}`}

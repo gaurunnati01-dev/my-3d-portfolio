@@ -68,15 +68,15 @@ const Contact = () => {
           textColor={"text-white"}
           withScrollTrigger={true}
         />
-        <div className="flex flex-col lg:flex-row px-5 sm:px-10 font-light text-white uppercase lg:text-[32px] text-[22px] sm:text-[26px] leading-none mb-10 gap-10 lg:gap-12">
+        <div className="flex flex-col lg:flex-row px-5 sm:px-10 font-light text-white uppercase lg:text-[22px] text-[18px] sm:text-[20px] leading-snug mb-10 gap-10 lg:gap-12">
           {/* Contact Details */}
-          <div className="flex flex-col w-full lg:w-1/2 gap-10">
+          <div className="flex flex-col w-full lg:w-1/2 gap-8">
             <div className="social-link">
               <h2>E-mail</h2>
               <div className="w-full h-px my-2 bg-white/30" />
               <a
                 href="mailto:gaurunnati01@gmail.com"
-                className="text-xl tracking-wider lowercase md:text-2xl lg:text-3xl hover:text-white/80 transition-colors"
+                className="text-base tracking-wider lowercase sm:text-lg lg:text-xl hover:text-white/80 transition-colors"
               >
                 gaurunnati01@gmail.com
               </a>

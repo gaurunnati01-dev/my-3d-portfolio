@@ -24,8 +24,8 @@ results driven webs/apps`;
           camera={{ position: [0, 0, -10], fov: 17.5, near: 1, far: 20 }}
         >
           <ambientLight intensity={0.5} />
-          <Float speed={0.5}>
-            <Planet scale={isMobile ? 0.7 : 1} />
+          <Float speed={0.65} floatIntensity={0.28}>
+            <Planet scale={isMobile ? 0.62 : 0.82} position={[0, 0.05, 0]} />
           </Float>
           <Environment resolution={256}>
             <group rotation={[-Math.PI / 3, 4, 1]}>
@@ -58,12 +58,14 @@ results driven webs/apps`;
         </Canvas>
       </figure>
 
-      {/* Header and Tagline in front - All solid black */}
-      <div className="relative z-10 w-full text-xl pointer-events-none text-black">
+      {/* Header and Tagline in front - Compact so 3D Planet & Orbit stand out clearly */}
+      <div className="relative z-10 w-full pointer-events-none text-black">
         <AnimatedHeaderSection
-          title={"Hi, I'm Unnati Gaur"}
+          subTitle={"Full-Stack & 3D Developer"}
+          title={"Hey, I'm Unnati Gaur"}
           text={text}
           textColor={"text-black"}
+          compactTitle={true}
         />
       </div>
     </section>

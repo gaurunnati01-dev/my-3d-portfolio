@@ -133,15 +133,15 @@ const Works = () => {
 
             {/* title */}
             <div className="flex justify-between px-5 sm:px-10 text-black transition-all duration-500 md:group-hover:px-12 md:group-hover:text-white">
-              <h2 className="lg:text-[32px] text-[22px] sm:text-[26px] leading-none">
+              <h2 className="lg:text-[24px] text-[18px] sm:text-[20px] font-semibold leading-snug">
                 {project.name}
               </h2>
-              <Icon icon="lucide:arrow-up-right" className="md:size-6 size-5" />
+              <Icon icon="lucide:arrow-up-right" className="md:size-5 size-4 shrink-0" />
             </div>
             {/* divider */}
             <div className="w-full h-0.5 bg-black/80" />
             {/* framework */}
-            <div className="flex flex-wrap px-5 sm:px-10 text-xs leading-loose uppercase transition-all duration-500 md:text-sm gap-x-5 md:group-hover:px-12">
+            <div className="flex flex-wrap px-5 sm:px-10 text-xs leading-loose uppercase transition-all duration-500 gap-x-4 md:group-hover:px-12">
               {project.frameworks.map((framework) => (
                 <p
                   key={framework.id}
