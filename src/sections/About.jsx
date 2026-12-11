@@ -13,13 +13,13 @@ const About = () => {
     I build scalable, high-performance solutions
     from prototype to production`;
 
-  const aboutText = `I am a Software Developer who cares about one thing: building software that actually works under pressure.
+  const aboutText = `I am an SDE, Full-Stack Developer, AI Engineer, and Forward Deployed Engineer (FDE) who cares about building software that holds up under real-world pressure.
 
-I don't just write code; I architect solutions. Whether it's optimizing a database query, fixing a stubborn UI bug, or building a 3D experience from scratch, my focus is always on performance and clean structure.
+After graduating with a B.Tech in Computer Science and completing my Full-Stack Internship at Moutups, I focus on clean architecture, measurable outcomes, and shipping resilient products from prototype to production.
 
-My background includes building full-stack applications with React, Node.js, and Python. I enjoy the challenge of taking a complex problem, breaking it down, and writing the cleanest possible code to solve it.
+My background spans full-stack applications (React, Next.js, Node.js, Express, Python, SQL/MongoDB), browser computer-vision & LLM workflows, and interactive 3D web experiences.
 
-Currently, I am looking for a Software Developer role where I can bring my obsession with performance and clean architecture to a team that values shipping high-quality products.`;
+Currently seeking full-time SDE, Fullstack Developer, AI Engineer, or Forward Deployed Engineer (FDE) roles where I can contribute from day one.`;
 
   const imgRef = useRef(null);
 

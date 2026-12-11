@@ -8,9 +8,9 @@ export const personalInfo = {
 
 export const servicesData = [
   {
-    title: "FullStack Development",
+    title: "SDE & Fullstack Development",
     description:
-      "Your business deserves a fast, secure, and future-proof digital foundation. I develop custom web apps with clean architecture, optimized databases, and seamless integrations—ensuring reliability at every layer.",
+      "Fast, secure, and maintainable software architecture from REST APIs and auth systems to interactive React/Next.js interfaces and relational databases.",
     items: [
       {
         title: "Backend Engineering",
@@ -46,9 +46,9 @@ export const servicesData = [
     ],
   },
   {
-    title: "AI & Applied Automation",
+    title: "AI & Forward Deployed Systems",
     description:
-      "From browser computer-vision detection to CI-automated LLM pipelines, I build AI integrations with strict schema guards and resilient fallbacks.",
+      "From browser computer-vision detection to CI-automated LLM pipelines, I ship applied AI integrations with strict schema guards, observability, and resilient fallbacks.",
     items: [
       {
         title: "Browser Vision",

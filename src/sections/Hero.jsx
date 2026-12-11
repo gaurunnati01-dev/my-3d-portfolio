@@ -61,7 +61,7 @@ results driven webs/apps`;
       {/* Header and Tagline in front - Compact so 3D Planet & Orbit stand out clearly */}
       <div className="relative z-10 w-full pointer-events-none text-black">
         <AnimatedHeaderSection
-          subTitle={"Full-Stack & 3D Developer"}
+          subTitle={"SDE · Fullstack · AI & Forward Deployed Engineer"}
           title={"Hey, I'm Unnati Gaur"}
           text={text}
           textColor={"text-black"}

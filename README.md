@@ -1,4 +1,6 @@
-# 🌐 3D Awwwards-Level Developer Portfolio
+# 🌐 3D Awwwards-Level Developer Portfolio — Unnati Gaur
+
+**SDE · Fullstack Developer · AI Engineer · Forward Deployed Engineer (FDE)** — B.Tech CSE '26 & former Full-Stack Intern at **Moutups** (completed).
 
 ### Built with React, GSAP, Three.js, TailwindCSS
 
